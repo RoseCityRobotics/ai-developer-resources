@@ -46,6 +46,7 @@ We are a robotics integrator developing technology for autonomous disassembly of
 - [Generative AI with Large Language Models](https://www.deeplearning.ai/courses/generative-ai-with-llms/) - *** AWS /DeepLearning.AI
 
 ### Tutorials
+- [Process Tactile Sensor Data with Python](https://roboskin.ai/guides/python-tactile-data-processing) - RoboSkin.ai; free CSV quality checks, contact-event segmentation and heatmaps using downloadable synthetic data and code.
 - [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY) - Andrej Karpathy
 - [Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) - Kaggle
 - [Getting Started with Machine Learning in Python](https://www.stxnext.com/blog/getting-started-machine-learning-python/) - STX Next
