@@ -55,6 +55,7 @@ We are a robotics integrator developing technology for autonomous disassembly of
 - [A Neural Network in 11 lines of Python](https://iamtrask.github.io/2015/07/12/basic-python-network/) - i am trask
 - [An Introduction to different Types of Convolutions in Deep Learning](https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f4d) - Paul-Louis Prove
 - [TensorFlow Official Tutorials for Beginners and for Experts](https://www.tensorflow.org/tutorials) - TensorFlow
+- [BotsTest](https://botstest.com/) - [Imitation learning roadmap for robotics](https://botstest.com/roadmaps/research/imitation-learning-data-policy/) covering demonstration data, training, and held-out evaluation.
 - [PyTorch Official Tutorials](https://pytorch.org/tutorials/) - PyTorch
 
 ### Books
